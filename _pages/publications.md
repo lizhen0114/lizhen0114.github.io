@@ -28,6 +28,9 @@ author_profile: true
 2. _Residual spectral instabilities in representation learning_<br>
    **Zhen Li**<br>
    [arXiv:2610.11257](https://arxiv.org/abs/2610.11257) (2026)
+3. _Premature thermodynamic limits: A statistical-mechanical model of the law of small numbers and cognitive crossover_<br>
+   **Zhen Li**<br>
+   [arXiv:2612.33922](https://arxiv.org/abs/2612.33922) (2026)
 
 ## Presentation
 1.  _The thermodynamic efficiency and entropy generation rate of the Lorenz system_<br>
